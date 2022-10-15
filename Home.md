@@ -8,3 +8,8 @@
   </p>
 </div>
 
+## GUI Documentation
+[[Go to SmartStitch GUI Documentation|GUI-Version-Documentation]]
+
+## Console Documentation
+[[Go to SmartStitch Console Documentation|Console-Version-Documentation]]
