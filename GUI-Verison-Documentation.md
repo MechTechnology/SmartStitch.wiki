@@ -1,3 +1,4 @@
+
 # GUI Version Documentation
 GUI Version of SmartStitch is very feature packed, so to make it easier for user to navigate, it is broken down to 3 main tabs.
 * Basic -> (Holds Basic Settings)
@@ -11,12 +12,12 @@ These are the required settings that all users should be mindful of.
 </div>
 
 ## Input Folder Path
+Here you have to set the path for the Input Folder which contains the raws that will be processed by the program. by directly inputing the path or by using the browse
 <div align="center">
   <img src="https://i.imgur.com/NUVMSzo.png">
 </div>
-Here you have to set the path for the Input Folder which contains the raws that will be processed by the program. by directly inputing the path or by using the browse
 
-### [v3 Feature Change]
+**[v3 Feature Change]**
 * There is no longer a need for a batch mode that existed in v2 thus it was removed.
 * the program will now automatically explore the input for possible viable work directories (Folders with img files in it).
 * It will work through each directory and create an output path, with the same directory structure.
@@ -77,6 +78,3 @@ Here you set the size that you want most panel to roughly be, the program will u
 
 **Default:**
 * ```5000```
-
-
-
