@@ -7,3 +7,7 @@
     Here you will find detailed documentation about every aspect of the program.
   </p>
 </div>
+
+## Smart Stitch GUI Documentation
+
+## Smart Stitch Console Documentation
